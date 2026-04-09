@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Card chính */
+.card {
+    width: 380px;
+    height: 600px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    color: white;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Lớp mờ dưới */
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.65), rgba(0,0,0,0.05));
+}
+
+/* Nội dung text */
+.content {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+    z-index: 10;
+    width: 85%;
+}
+
+.content h2 {
+    margin: 0 0 8px 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.content p {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+    opacity: 0.85;
+}
+
+/* Nút Explore */
+.explore-btn {
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.explore-btn i {
+    font-style: normal;
+    font-size: 18px;
+}

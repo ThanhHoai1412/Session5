@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: #0077ff; /* xanh lam */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ô xám ban đầu full */
+.container {
+    width: 100%;
+    height: 100%;
+    background-color: #6e6a75;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: transform 0.4s ease;
+}
+
+.container h1 {
+    color: #fff;
+    font-size: 64px;
+    font-family: Arial, sans-serif;
+}
+
+/* hover: thu nhỏ */
+.container:hover {
+    transform: scale(0.9);
+}

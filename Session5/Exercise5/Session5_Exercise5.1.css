@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    background-color: #888; /* xám */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.5s ease;
+}
+
+.container h1 {
+    color: white;
+    font-size: 60px;
+    font-family: Arial, sans-serif;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+}
+
+/* Hover đổi sang đen */
+.container:hover {
+    background-color: #000;
+}
+
+/* Hiệu ứng fade in chữ */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
